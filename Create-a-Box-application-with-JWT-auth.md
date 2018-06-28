@@ -1,4 +1,4 @@
-# JWT application setup
+## JWT application setup
 https://developer.box.com/docs/setting-up-a-jwt-app)
 
 1. Login as __archivematica user__ using the university of hull box account 
@@ -27,3 +27,9 @@ To test the app using the developer token (valid for 60 mins)
 ```
 curl https://api.box.com/2.0/folders/0 -H "Authorization: Bearer 3kkB4NijFP3Wkzl5SK1ZuwNk2gnWz2v0"
 ```
+
+## Authenticate with JWT
+https://developer.box.com/docs/authenticate-with-jwt
+
+## Work with Webhooks
+https://developer.box.com/docs/work-with-webhooks
