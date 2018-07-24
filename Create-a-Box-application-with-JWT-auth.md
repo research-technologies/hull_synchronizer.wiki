@@ -1,8 +1,8 @@
 ## JWT application setup
 https://developer.box.com/docs/setting-up-a-jwt-app
 
-1. Login as __archivematica user__ using the university of hull box account
-2. Click on __Dev Console__ in the left hand menu and go to the Box developer console
+1. Login as __archivematica user__ using the [university of hull box account](https://universityofhull.app.box.com)
+2. Click on __Dev Console__ in the left hand menu and go to the Box developer console ([link](https://universityofhull.app.box.com/developers/services))
 3. click on the __Create New App__ option.
 4. On the next page, click on the type of application you'd like to build (__Custom App__) and click the Next button.
 5. On the authentication method page that comes up, click on the option for __OAuth 2.0 with JWT__ and click the Next button.
