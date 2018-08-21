@@ -112,6 +112,9 @@ https://developer.box.com/docs/construct-jwt-claim-manually
     }
     ```
 
+## Work with files
+https://developer.box.com/docs/work-with-files
+
 ## Work with users
 https://developer.box.com/docs/work-with-users
 
