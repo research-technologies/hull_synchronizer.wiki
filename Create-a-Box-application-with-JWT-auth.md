@@ -79,6 +79,14 @@ https://developer.box.com/docs/authenticate-with-jwt
     # Boxr::BoxrError: 400: {"error":"unauthorized_client","error_description":"This app is not authorized by the enterprise admin"}
     ```
 
+Reference for Boxr Client: 
+  - https://github.com/cburnette/boxr/blob/master/lib/boxr/
+  - https://github.com/cburnette/boxr/blob/master/lib/boxr/folders.rb
+  - https://github.com/cburnette/boxr/blob/master/lib/boxr/files.rb
+  - https://github.com/cburnette/boxr/blob/master/lib/boxr/collaborations.rb
+  - https://github.com/cburnette/boxr/blob/master/lib/boxr/users.rb
+
+
 ## Authenticate with JWT (API)
 https://developer.box.com/docs/construct-jwt-claim-manually
 
@@ -111,6 +119,7 @@ https://developer.box.com/docs/construct-jwt-claim-manually
     "error_description": "This app is not authorized by the enterprise admin"
     }
     ```
+
 
 ## Work with files
 https://developer.box.com/docs/work-with-files
