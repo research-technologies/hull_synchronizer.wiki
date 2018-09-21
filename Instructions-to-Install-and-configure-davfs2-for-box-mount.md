@@ -1,5 +1,3 @@
-# Instructions to Install and configure davfs2 on Ubuntu for box
-
 __Reference:__     
 https://uisapp2.iu.edu/confluence-prd/display/SOICKB/Using+Box+under+Linux    
 Section Mounting Box (davfs2)    
