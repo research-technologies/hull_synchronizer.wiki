@@ -22,7 +22,7 @@ FILE.csv will be written into your chosen folder, and will be submitted with you
 Structure your deposit as follows:
 
 ```
-top-level-folder
+deposit-folder
 ├── a-file
 ├── an-other-file
 ├── a-folder
@@ -44,5 +44,8 @@ top-level-folder
 
 ### With Box
 
+Share the `deposit-folder` with the box user.
+
 ### With Box and FTP
 
+If your deposit is *to big for box*. Prepare the deposit as follows ... @todo
