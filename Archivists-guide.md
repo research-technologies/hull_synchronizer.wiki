@@ -18,12 +18,14 @@ top-level-folder
 ├── an-other-folder
 |   ├── a-child-folder
 |   |   └── a-file
-|   ├── a-file
+|   └── a-file
 ├── metadata
 |   ├── DESCRIPTION.csv
 |   └── an-other-metadata-file 
 └── FILES.csv
 ```
+
+`FILES.csv` and `metadata/DESCRIPTION.csv` MUST be present.
 
 ## Transfer the deposit for processing
 
