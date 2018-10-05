@@ -2,7 +2,18 @@
 
 ## Generate FILES.csv
 
+FILES.csv provides the synchronizer with a full list of files to be processed, along with the filesize and (optionally) a checksum. There is a windows batch script available to automate the creation of FILES.csv. 
+
+Download the script to your PC: [directory_csv.bat](https://raw.githubusercontent.com/research-technologies/hull_synchronizer/ab77dbbe63a6cd6a711d88e92a13ad715129b9c1/app/assets/directory_csv.bat) 
+
+Double-click on the script and follow the instructions provided.
+
+FILE.csv will be written into your chosen folder, and will be submitted with your deposit.
+
 ## Prepare DESCRIPTION.csv
+
+@todo info about required column headings
+@todo info about generating from assetbank and sharepoint
 
 ## Structure the deposit
 
