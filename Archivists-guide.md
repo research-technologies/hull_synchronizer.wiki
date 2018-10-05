@@ -8,7 +8,7 @@ Download the script to your PC: [directory_csv.bat](https://raw.githubuserconten
 
 Double-click on the script and follow the instructions provided.
 
-FILE.csv will be written into your chosen folder, and will be submitted with your deposit.
+FILES.csv will be written into your chosen folder, and will be submitted with your deposit.
 
 ## Prepare DESCRIPTION.csv
 
@@ -38,7 +38,7 @@ deposit-folder
 └── FILES.csv
 ```
 
-`FILES.csv` and `metadata/DESCRIPTION.csv` MUST be present.
+`FILES.csv` and `DESCRIPTION.csv` MUST be present. They MAY be placed within a folder called `metadata`.
 
 ## Transfer the deposit for processing
 
