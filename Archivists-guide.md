@@ -13,7 +13,9 @@ FILE.csv will be written into your chosen folder, and will be submitted with you
 ## Prepare DESCRIPTION.csv
 
 @todo info about required column headings
-@todo info about generating from assetbank and sharepoint
+
+@todo info about generating from assetbank and sharepoint, and downloading a template
+
 
 ## Structure the deposit
 
