@@ -23,15 +23,19 @@ Structure your deposit as follows:
 
 ```
 deposit-folder
-├── a-file
-├── an-other-file
-├── a-folder
-|   ├── a-file
-|   └── an-other-file
-├── an-other-folder
-|   ├── a-child-folder
-|   |   └── a-file
-|   └── a-file
+├── data-file
+├── an-other-data-file
+├── data-folder
+|   ├── data-file
+|   └── an-other-data-file
+├── an-other-data-folder
+|   ├── a-child-data-folder
+|   |   └── data-file
+|   └── data-file
+├── submissionDocumentation
+|   ├── source-metadata.xsls
+|   ├── an-admin-file
+|   ├── an-other-admin-file
 ├── metadata
 |   ├── DESCRIPTION.csv
 |   └── an-other-metadata-file 
