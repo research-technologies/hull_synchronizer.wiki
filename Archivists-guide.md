@@ -18,26 +18,16 @@ _SYNCHRONIZER_APP_URL_/@todo
 
 | Required columnn headings  | Optional column headings  | 
 |---|---|
-|  filename |   |
-| accession_number  |   |
-|  reference |   |
-
-Required columnn headings:
-* 
-* 
-* 
-
-Optional column headings:
-* title
-* access_status
-* copyright
-* creator
-* date
-* description
-* user_description
-* keywords
-* language
-* depositor
+|  filename | title  |
+| accession_number  | access_status  |
+|  reference | copyright  |
+|   | creator  |
+|   | date  |
+|   | description  |
+|   |  user_description |
+|   | keywords  |
+|   |  language |
+|   |  depositor |
 
 ### Converting from assetbank and sharepoint
 
@@ -76,13 +66,11 @@ deposit-folder
 
 `FILES.csv` lists every file and can be generated using the windows bat file mentioned above. If assembling manually, this file MUST contain the following columns:
 
-* path # relative path
-* filename
-* file_size
-
-Additionally it MAY contain a column containing a checksum
-
-* checksum
+| Required columnn headings  | Optional column headings  | 
+|---|---|
+|  path | checksum|
+|  filename | |
+| file_size| |
 
 A folder called `submissionDocumentation` MAY exist and MAY contain additional files that are not part of the core archival ingest, eg. agreements, original metadata source, licenses etc.
 
