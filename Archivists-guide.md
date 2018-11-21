@@ -4,7 +4,7 @@
 
 FILES.csv provides the synchronizer with a full list of files to be processed, along with the filesize and (optionally) a checksum. There is a windows batch script available to automate the creation of FILES.csv. 
 
-Download the script to your PC: [directory_csv.bat](https://raw.githubusercontent.com/research-technologies/hull_synchronizer/ab77dbbe63a6cd6a711d88e92a13ad715129b9c1/app/assets/directory_csv.bat) - @todo replace this with link in application
+Download the script to your PC: [directory_csv.bat](https://raw.githubusercontent.com/research-technologies/hull_synchronizer/ab77dbbe63a6cd6a711d88e92a13ad715129b9c1/app/assets/directory_csv.bat)
 
 Double-click on the script and follow the instructions provided, entering the path to the folder you are ingesting.
 
@@ -14,7 +14,7 @@ FILES.csv will be written into your chosen folder, to be submitted with your dep
 
 Download the template from:
 
-_SYNCHRONIZER_APP_URL_/@todo
+@todo
 
 | Required columnn headings  | Optional column headings  | 
 |---|---|
