@@ -16,10 +16,16 @@ Download the template from:
 
 _SYNCHRONIZER_APP_URL_/@todo
 
+| Required columnn headings  | Optional column headings  | 
+|---|---|
+|  filename |   |
+| accession_number  |   |
+|  reference |   |
+
 Required columnn headings:
-* filename
-* accession_number
-* reference
+* 
+* 
+* 
 
 Optional column headings:
 * title
