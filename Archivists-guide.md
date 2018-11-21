@@ -84,6 +84,8 @@ Share the `deposit-folder` with the box user.
 
 If your deposit is *to big for box*. Prepare the deposit as follows:
 
-Create a folder for sharing with box as normal. Use this folder for the `DESCRIPTION.csv`, `FILES.csv` and other `submissionDocumentation`. Everything else should be transferred to the server via FTP.
+Create a `deposit-folder` for sharing with box as normal. Use this folder for the `DESCRIPTION.csv`, `FILES.csv` and other `submissionDocumentation`. Everything else should be transferred to the server via FTP.
 
 `DESCRIPTION.csv` MUST contain the _full path_ on the server where the FTP'd data will be found, for example, if your FTP directory is called `/data/ftp_transfers/`, your path might be `/data/ftp_transfers/deposit-folder/data-folder`. `FILES.csv` does not need to contain the FTP'd files.
+
+Share the `deposit-folder` with the box user.
