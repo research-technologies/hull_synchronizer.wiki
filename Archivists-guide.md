@@ -1,6 +1,6 @@
 # Archivists guide
 
-## Generate `FILES.csv`
+## Generate FILES.csv
 
 `FILES.csv` provides the synchronizer with a full list of files to be processed, along with the filesize and (optionally) a checksum. There is a windows batch script available to automate the creation of `FILES.csv`. 
 
@@ -10,7 +10,7 @@ Double-click on the script and follow the instructions provided, entering the pa
 
 `FILES.csv` will be written into your chosen folder, to be submitted with your deposit.
 
-## Prepare `DESCRIPTION.csv`
+## Prepare DESCRIPTION.csv
 
 Download the template from:
 
