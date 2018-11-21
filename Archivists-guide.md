@@ -1,16 +1,16 @@
 # Archivists guide
 
-## Generate FILES.csv
+## Generate `FILES.csv`
 
-FILES.csv provides the synchronizer with a full list of files to be processed, along with the filesize and (optionally) a checksum. There is a windows batch script available to automate the creation of FILES.csv. 
+`FILES.csv` provides the synchronizer with a full list of files to be processed, along with the filesize and (optionally) a checksum. There is a windows batch script available to automate the creation of `FILES.csv`. 
 
 Download the script to your PC: [directory_csv.bat](https://raw.githubusercontent.com/research-technologies/hull_synchronizer/ab77dbbe63a6cd6a711d88e92a13ad715129b9c1/app/assets/directory_csv.bat)
 
 Double-click on the script and follow the instructions provided, entering the path to the folder you are ingesting.
 
-FILES.csv will be written into your chosen folder, to be submitted with your deposit.
+`FILES.csv` will be written into your chosen folder, to be submitted with your deposit.
 
-## Prepare DESCRIPTION.csv
+## Prepare `DESCRIPTION.csv`
 
 Download the template from:
 
@@ -55,9 +55,9 @@ deposit-folder
 |   ├── an-admin-file
 |   ├── an-other-admin-file
 ├── metadata
-|   ├── DESCRIPTION.csv
+|   ├── `DESCRIPTION.csv`
 |   └── an-other-metadata-file 
-└── FILES.csv
+└── `FILES.csv`
 ```
 
 `FILES.csv` and `DESCRIPTION.csv` MUST be present. They MAY be placed within a folder called `metadata`.
